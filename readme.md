@@ -1,0 +1,1 @@
+Scrimba project: a color scheme generator API built with vanilla JavaScript. Select base color and color scheme mode to generate a your five-color palette.

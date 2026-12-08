@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Scheme Generator</title>
+    <link rel="stylesheet" href="styles.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+    <div class="copied-banner" id="banner"><p>Color copied to clipboard!</p></div>
+
+    <h1>Color Scheme Generator</h1>
+    <p>Select a seed color and mode to generate a custom palette. Click any hex code to copy it. 😊</p>
+
+    <div class="app-container">
+
+        <div class="top-menu">
+            <input type="color" id="color-input">
+            <select name="type" id="type-input">
+                <option value="monochrome">Monochrome</option>
+                <option value="monochrome-dark">Monochrome-dark</option>
+                <option value="monochrome-light">Monochrome-light</option>
+                <option value="analogic">Analogic</option>
+                <option value="complement">Complement</option>
+                <option value="analogic-complement">Analogic-complement</option>
+                <option value="triad">Triad</option>
+            </select>
+            <button id="scheme-btn">Get color scheme</button>
+        </div>
+
+
+        <div class="main-color-panel">
+
+            <div class="color">
+                <div class="color-strip color-1" id="strip-1">
+
+                </div>
+                <div class="color-text">
+                    <p id="label-1">#F55A5A</p>
+                </div>
+            </div>
+
+            <div class="color">
+                <div class="color-strip color-2" id="strip-2">
+
+                </div>
+                <div class="color-text">
+                    <p id="label-2">#4ECDC4</p>
+                </div>
+            </div>
+
+            <div class="color">
+                <div class="color-strip color-3" id="strip-3">
+                    
+                </div>
+                <div class="color-text">
+                    <p id="label-3">#45B7D1</p>
+                </div>
+            </div>
+
+            <div class="color">
+                <div class="color-strip color-4" id="strip-4">
+
+                </div>
+                <div class="color-text">
+                    <p id="label-4">#96CEB4</p>
+                </div>
+            </div>
+
+            <div class="color">
+                <div class="color-strip color-5" id="strip-5">
+
+                </div>
+                <div class="color-text">
+                    <p id="label-5">#FFEAA7</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+
+</body>
+</html>
